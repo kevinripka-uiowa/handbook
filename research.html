@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research | SJMC Production Handbook</title>
-<meta name="description" content="Finding and checking sources for media work: kinds of sources, where to search, why AI isn't a search engine, verifying images and data, and attribution.">
+<meta name="description" content="Finding and checking sources for media work: kinds of sources, where to search, why AI answers aren't search results, verifying images and data, and attribution.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -88,7 +88,7 @@
     <li><a href="#kinds">Kinds of sources</a></li>
     <li><a href="#where">Where to search</a></li>
     <li><a href="#wikipedia">Wikipedia</a></li>
-    <li><a href="#ai">AI is not a search engine</a></li>
+    <li><a href="#ai">AI answers aren't search results</a></li>
     <li><a href="#laundering">The information laundering chain</a></li>
     <li><a href="#checking">Checking a source</a></li>
     <li><a href="#images">Checking images and video</a></li>
@@ -162,6 +162,7 @@
     <tr><td>Industry and market numbers</td><td>Industry reports through library databases, trade publications, trade associations</td></tr>
     <tr><td>Government actions</td><td>Agency websites, meeting agendas and minutes, court records, public records requests</td></tr>
     <tr><td>People who know</td><td>Experts, officials, and people affected. Find them through their published work, organizations, and university directories.</td></tr>
+    <tr><td>Leads on a new topic</td><td>AI tools with web search or a deep research mode, such as Perplexity, ChatGPT, Gemini, or Claude. Treat what they list as leads: open and read each source, then search for the originals. See <a href="#rag">When AI searches the web</a>.</td></tr>
   </tbody>
 </table>
 </div>
@@ -199,22 +200,23 @@
 <p>No footnote? Find a real source or drop the claim. Never copy a reference you haven't opened. Footnotes can also lead back to Wikipedia itself. See <a href="#citogenesis">When Wikipedia launders its own errors</a>.</p>
 
 
-<h2 id="ai">AI is not a search engine</h2>
+<h2 id="ai">AI answers aren't search results</h2>
 
-<p>A search engine <b>retrieves</b>. It points to pages that already exist, and you open them, see who wrote them, and judge them yourself. Generative AI tools such as ChatGPT, Claude, and Gemini <b>generate</b>. They predict what a likely answer sounds like. Usually that's close to true. Sometimes it's confidently wrong, and the two look the same.</p>
+<p>A search engine <b>retrieves</b>. It points to pages that already exist, and you open them, see who wrote them, and judge them yourself. Generative AI tools such as ChatGPT, Claude, and Gemini <b>generate</b>. They write a new answer, predicting what a likely answer sounds like. Usually that's close to true. Sometimes it's confidently wrong, and the two look the same.</p>
+<p>The line has blurred. Most AI chat tools now search the web on their own, and search engines now write AI answers above the results. But the model inside still writes the answer you read. Even when it searched, you're reading its version of what it found, not the pages themselves. So ask two questions: did it look this up, or answer from memory? And does the source actually say that?</p>
 
 <h3>What goes wrong</h3>
 <ul>
-  <li><b>Invented sources.</b> They produce citations, links, studies, and quotes that don't exist, with real-sounding authors and journals.</li>
-  <li><b>Real sources, wrong claims.</b> A real study is cited for something it doesn't say.</li>
+  <li><b>Real sources, wrong claims.</b> A real study or article is cited for something it doesn't say. This is the most common problem now that most tools search the web.</li>
+  <li><b>Invented sources.</b> They can produce citations, links, studies, and quotes that don't exist, with real-sounding authors and journals. This happens most when the tool answers from memory or when you ask for academic references.</li>
   <li><b>Wrong details.</b> Dates, numbers, names, and titles are slightly off.</li>
-  <li><b>Out of date.</b> Training data stops at a point in time. Recent events may be missing or mixed up.</li>
-  <li><b>Web search doesn't fix it.</b> See the next section.</li>
+  <li><b>Out of date.</b> A model's training data stops at a point in time. When the tool doesn't search, recent events may be missing or mixed up, and it may not tell you.</li>
+  <li><b>Web search helps but doesn't fix it.</b> See the next section.</li>
 </ul>
 <p>How often this happens, and the terms for it, are on <a href="ai.html#accuracy">AI: Accuracy</a>.</p>
 
 <h3 id="rag">When AI searches the web</h3>
-<p>Many AI tools now search the web or read a file you upload, then write an answer from what they found, with links. This is called <b>retrieval-augmented generation (RAG)</b>. It helps, but the facts still pass through a language model that rewrites them. It doesn't copy and paste. Three things go wrong:</p>
+<p>Many AI tools now search the web or read a file you upload, then write an answer from what they found, with links. ChatGPT, Claude, Gemini, and Copilot do it, and answer engines such as Perplexity and Google's AI Mode are built around it. Newer tools search, read, and search again on their own, and "deep research" modes turn dozens of sources into a cited report. This is called <b>retrieval-augmented generation (RAG)</b>. It helps, but the facts still pass through a language model that rewrites them. It doesn't copy and paste. Three things go wrong:</p>
 <div class="table-wrap">
 <table>
   <thead><tr><th>Error</th><th>What happens</th></tr></thead>
@@ -225,7 +227,13 @@
   </tbody>
 </table>
 </div>
-<p>A link next to an answer means the tool found a page. It doesn't mean the page says what the answer says. Open it.</p>
+<p>Deep research modes pull in more sources, but every source still goes through these same steps. More sources doesn't mean more accurate.</p>
+<p>Two more problems come from what the tool can reach:</p>
+<ul>
+  <li><b>Copies instead of the original.</b> Many news sites block AI tools from reading their pages. So the tools lean on what they can reach: copies of the story on other sites, aggregators, Reddit, and pages written to rank in search. Find and cite the original reporting.</li>
+  <li><b>Content written for AI.</b> Companies and campaigns now write pages so AI tools will pick them up and repeat them, and some sites fill up with AI-written pages. When an AI answer cites one of these, it can repeat AI-written text as if it were a source. It's the same loop as <a href="#citogenesis">Wikipedia laundering its own errors</a>.</li>
+</ul>
+<p>A link next to an answer usually means the tool found a page. Sometimes the link is broken or made up. Either way, it doesn't mean the page says what the answer says. Open it.</p>
 
 <h3>AI summaries in search results</h3>
 <p>Google and other search engines now put an AI-written summary above the results. It looks like a search result, but it's generated. In a Pew Research Center study of 900 U.S. adults' browsing in March 2025, people clicked a search result on 15% of visits with no AI summary and 8% with one. They clicked a link inside the summary on 1%. Scroll past the summary and open the sources.</p>
@@ -242,6 +250,7 @@
 <ul>
   <li>To get oriented: explain a term or a process you'll then check in a real source.</li>
   <li>To find search terms for library databases, angles, and kinds of experts to look for.</li>
+  <li>To find leads, with web search or deep research turned on. Then open and read every source it lists.</li>
   <li>To raise counterarguments that test your thinking.</li>
   <li>To summarize a long document you also read yourself.</li>
 </ul>
@@ -251,8 +260,8 @@
 <table>
   <thead><tr><th></th><th>Wikipedia</th><th>Generative AI</th></tr></thead>
   <tbody>
-    <tr><td>Where it comes from</td><td>Summarizes sources you can see</td><td>Generates text from patterns in its training data</td></tr>
-    <tr><td>Can you trace it?</td><td>Yes, through its footnotes</td><td>Often not</td></tr>
+    <tr><td>Where it comes from</td><td>Summarizes sources you can see</td><td>Generates text from patterns in its training data, plus any pages it searched</td></tr>
+    <tr><td>Can you trace it?</td><td>Yes, through its footnotes</td><td>Only when it shows links, and the links may not say what it claims</td></tr>
     <tr><td>Basic facts</td><td>Usually fine</td><td>Check them anyway</td></tr>
     <tr><td>Bigger claims</td><td>Follow the footnotes</td><td>Find and read real sources</td></tr>
     <tr><td>Good for</td><td>Getting oriented and finding sources</td><td>Getting oriented and finding search terms</td></tr>
@@ -273,6 +282,7 @@
 
 <h3>Try it</h3>
 <p>Ask a generative AI tool for five scholarly sources on a topic you know well. Run the four checks above on each one. Sort them into three groups: real and accurate, real but misdescribed, and not found. Notice which kind of error fooled you longest.</p>
+<p>Then ask again with web search or deep research turned on. More of the sources will be real. Check whether they say what the answer claims. That's the error search doesn't fix.</p>
 <p>More on using AI responsibly is on the <a href="ai.html">AI</a> page.</p>
 
 
@@ -418,7 +428,7 @@
   <dd>Usually not. Use it to find the original sources in its footnotes, and cite those. See <a href="#wikipedia">Wikipedia</a>.</dd>
 
   <dt>Can I use facts that generative AI gave me?</dt>
-  <dd>Only after you find each one in a real source you've read. AI is never the source. See <a href="#ai">AI is not a search engine</a>.</dd>
+  <dd>Only after you find each one in a real source you've read. AI is never the source. See <a href="#ai">AI answers aren't search results</a>.</dd>
 
   <dt>The AI answer had links. Is that enough?</dt>
   <dd>No. Open each link and check that the page says what the answer says. See <a href="#rag">When AI searches the web</a>.</dd>

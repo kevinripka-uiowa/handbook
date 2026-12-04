@@ -336,7 +336,8 @@
   <tbody>
     <tr><td>Machine learning utilities</td><td>Features built into software that do one task: background removal, noise reduction, transcription, auto-captions, subject selection, Enhance Speech</td><td>They save time on tasks you could do by hand. Check the result. Transcripts and captions get names and words wrong.</td></tr>
     <tr><td>Generative fill and upscaling</td><td>Photoshop Generative Fill, AI upscaling, AI image expansion</td><td>They invent pixels that weren't there. Not allowed in news photos. See <a href="photo.html#editing">Photo: Editing standards</a>.</td></tr>
-    <tr><td>Broad generative AI</td><td>ChatGPT, Claude, Gemini, Copilot. One tool that makes text, images, code, and more from a prompt.</td><td>Fluent and confident, and can be wrong. Not a search engine. See <a href="research.html#ai">Research</a>. Code it writes needs reading and testing. See <a href="web.html#ai-code">Web: Code written by AI</a>.</td></tr>
+    <tr><td>Broad generative AI</td><td>ChatGPT, Claude, Gemini, Copilot. One tool that makes text, images, code, and more from a prompt.</td><td>Fluent and confident, and can be wrong. Many search the web now, but they still write the answer, so a link doesn't mean the page says that. See <a href="research.html#ai">Research</a>. Code it writes needs reading and testing. See <a href="web.html#ai-code">Web: Code written by AI</a>.</td></tr>
+    <tr><td>Research and source tools</td><td>Tools that answer from a set of sources instead of from memory. Your own files: NotebookLM. The web: Perplexity, and the deep research modes in ChatGPT, Gemini, and Claude. Research papers: Elicit, Consensus, Scite, and AI assistants inside library databases, such as Scopus AI and Web of Science Research Assistant. See the UI Libraries' <a href="https://guides.lib.uiowa.edu/AIStudentGuide/databases">AI student guide</a>. <span class="todo">Check which AI database tools UI Libraries license.</span></td><td>Better grounded, and they show their sources, but they still rewrite what they read: check that each source says what the answer claims. They only know what's in their set, and paper tools often see abstracts, not full text or paywalled work. Files you upload go to the company, so keep unpublished or confidential material out. See <a href="research.html#rag">Research: When AI searches the web</a> and <a href="#privacy">Privacy</a>.</td></tr>
     <tr><td>Media-specific generative AI</td><td>Tools built for one medium: Adobe Firefly and Midjourney for images, video generators, voice and music generators</td><td>They make realistic media of things that never happened. The rules on this page apply most to these, and to images and video from broad generative AI.</td></tr>
   </tbody>
 </table>
@@ -389,12 +390,17 @@
 </div>
 
 <h3>How often it's wrong</h3>
-<p>Different models have different accuracy and hallucination rates, and each does better at some tasks than others. The rates change as models are updated. Suprmind keeps a current comparison: <a href="https://suprmind.ai/hub/ai-hallucination-rates-and-benchmarks/">AI hallucination rates and benchmarks</a>.</p>
+<p>Different models have different accuracy and hallucination rates, and each does better at some tasks than others. The rates change as models are updated. Two public leaderboards test current models and measure different things:</p>
+<ul>
+  <li><a href="https://github.com/vectara/hallucination-leaderboard">Vectara hallucination leaderboard</a>: how often a model adds something that isn't in a document it's asked to summarize. This is close to what happens when AI searches the web and summarizes what it found.</li>
+  <li><a href="https://artificialanalysis.ai/evaluations/omniscience">Artificial Analysis AA-Omniscience</a>: on knowledge questions, how often a model gives a wrong answer instead of saying it doesn't know.</li>
+</ul>
+<p>A model can rank well on one and badly on the other. Neither gives one hallucination rate for every task.</p>
 <p>Studies of news and research tasks have found high error rates:</p>
 <ul>
-  <li><b>45%</b> of AI answers about the news had at least one significant problem. Sourcing problems were the most common, in 31%. (European Broadcasting Union and BBC, October 2025. Journalists at 22 public media organizations checked more than 3,000 answers.)</li>
-  <li><b>More than 60%</b> of AI search tools' answers were wrong when asked to find the news article a quotation came from. (Tow Center for Digital Journalism, Columbia University, March 2025)</li>
-  <li><b>11% to 57%</b> of academic citations were made up, depending on the model. (Naser, 2026, a preprint not yet peer reviewed)</li>
+  <li><b>45%</b> of AI answers about the news had at least one significant problem. Sourcing problems were the most common, in 31%. Major accuracy problems, such as made-up details or out-of-date information, were in 20%. (European Broadcasting Union and BBC, October 2025. Journalists at 22 public media organizations checked more than 3,000 answers.)</li>
+  <li><b>More than 60%</b> of AI search tools' answers were wrong when asked to find the news article a quotation came from. (Tow Center for Digital Journalism, Columbia University, March 2025. Eight tools, 1,600 queries.)</li>
+  <li><b>11% to 57%</b> of academic citations didn't match a real paper, depending on the model, the subject, and how the question was asked. (Naser, 2026, a preprint not yet peer reviewed. 10 AI tools, about 70,000 citations.)</li>
 </ul>
 <p>Tools improve and tests differ, so don't treat these as fixed rates. They're a reason to check.</p>
 
